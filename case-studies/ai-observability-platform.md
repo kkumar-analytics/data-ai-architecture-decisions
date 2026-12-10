@@ -1,6 +1,6 @@
 # Case Study: AI Observability Platform (Observe → Optimize → Change)
 
-**Related decisions:** [ADR-0001 (flagship)](../adr/0001-deterministic-detection-over-llm-qualification.md) · [ADR-0002 (initial)](../adr/0002-cloud-run-service-and-job-over-gke.md) · [ADR-0003 (initial)](../adr/0003-mcp-tool-contracts-over-in-process-tools.md) · [ADR-0004 (initial)](../adr/0004-git-native-knowledge-over-vector-rag.md)
+**Related decisions:** [ADR-0001 (flagship)](../adr/0001-deterministic-detection-over-llm-qualification.md) · [ADR-0002 (initial)](../adr/0002-cloud-run-service-and-job-over-gke.md) · [ADR-0003 (initial)](../adr/0003-mcp-tool-contracts-over-in-process-tools.md) · [ADR-0004 (initial)](../adr/0004-git-native-knowledge-over-vector-rag.md) · [ADR-0005 (initial)](../adr/0005-layered-validation-and-review-for-knowledge-publishing.md)
 
 **Diagram sources:** [`diagrams/ai-observability-context.mmd`](../diagrams/ai-observability-context.mmd) · [`diagrams/ai-observability-loop.mmd`](../diagrams/ai-observability-loop.mmd) · [`diagrams/ai-observability-container.mmd`](../diagrams/ai-observability-container.mmd) · [`diagrams/ai-observability-deployment.mmd`](../diagrams/ai-observability-deployment.mmd)
 

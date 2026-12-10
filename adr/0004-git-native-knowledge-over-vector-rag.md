@@ -39,3 +39,7 @@ Treat the Markdown file itself as the knowledge base: schema-validated front mat
 ## Operational Consequences
 
 Investigations must read the generated index before opening individual cards — this is a protocol requirement, not a suggestion. Curating knowledge (capturing a new finding, a new concept, a new reference view) becomes explicit, named work with its own workflow, not a side effect of usage. The knowledge base grows as reviewed pull requests, which means its quality is bounded by review discipline rather than by retrieval-tuning effort.
+
+## Related Decisions
+
+[ADR-0005](0005-layered-validation-and-review-for-knowledge-publishing.md) (how cards are validated, reviewed and published).
