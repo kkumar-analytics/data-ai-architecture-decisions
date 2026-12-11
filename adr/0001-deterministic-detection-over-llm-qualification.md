@@ -141,7 +141,7 @@ Improving detection reliability is data- and threshold-engineering work, owned l
 
 ## Related Decisions
 
-[ADR-0002](0002-cloud-run-service-and-job-over-gke.md) (execution topology) · [ADR-0003](0003-mcp-tool-contracts-over-in-process-tools.md) (tool access) · [ADR-0004](0004-git-native-knowledge-over-vector-rag.md) (knowledge storage). These three remain at their original depth pending the same treatment applied here.
+[ADR-0002](0002-cloud-run-service-and-job-over-gke.md) (execution topology) · [ADR-0003](0003-mcp-tool-contracts-over-in-process-tools.md) (tool access) · [ADR-0004](0004-git-native-knowledge-over-vector-rag.md) (knowledge storage) · [ADR-0005](0005-layered-validation-and-review-for-knowledge-publishing.md) (knowledge publishing governance). These remain at their original depth pending the same treatment applied here.
 
 ## Sanitization Note
 

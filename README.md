@@ -56,6 +56,7 @@ ADR-0001 is the finished flagship record. The remaining ADRs preserve accepted d
 | [0002](adr/0002-cloud-run-service-and-job-over-gke.md) | Cloud Run Service and Job over GKE | Initial |
 | [0003](adr/0003-mcp-tool-contracts-over-in-process-tools.md) | MCP tool contracts over in-process tools | Initial |
 | [0004](adr/0004-git-native-knowledge-over-vector-rag.md) | Git-native knowledge over vector RAG | Initial |
+| [0005](adr/0005-layered-validation-and-review-for-knowledge-publishing.md) | Layered validation and review for AI knowledge publishing | Initial |
 
 ## Architectural Principles Behind These Decisions
 
