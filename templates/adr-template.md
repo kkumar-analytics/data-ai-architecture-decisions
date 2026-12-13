@@ -1,6 +1,7 @@
 # ADR-XXXX: <Short, decision-stating title>
 
 **Status:** Accepted | Superseded | Deprecated
+**Documentation maturity:** Initial | Flagship
 **Date:** YYYY-MM-DD
 **Project:** <Which case study this belongs to>
 **Deciders:** <Role — e.g. Platform Architecture Lead>

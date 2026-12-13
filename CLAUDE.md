@@ -4,7 +4,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repo is
 
-A documentation-only portfolio of sanitized architecture decisions (ADRs) and case studies from Google Cloud data/AI platform work. There is no code, build, lint, or test tooling. Content is Markdown plus Mermaid diagram sources. Quality is judged on honesty of trade-offs and on nothing identifying leaking.
+A documentation-only portfolio of sanitized architecture decisions (ADRs) and case studies from Google Cloud data/AI platform work. Content is Markdown plus Mermaid diagram sources; there is no build or lint step. Quality is judged on honesty of trade-offs and on nothing identifying leaking.
+
+The only code is the `/new-adr` skill's ADR validator:
+
+- Validate: `python3 .claude/skills/new-adr/scripts/validate_adr.py adr/*.md` (add `--strict` for a new ADR)
+- Test: `python3 -m unittest discover -s tests/skills/new-adr`
 
 ## Layout and how the pieces connect
 
