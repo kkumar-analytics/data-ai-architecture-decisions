@@ -9,7 +9,7 @@ This is a personal architecture-decisions portfolio, not an open-source project 
 3. Extract each genuinely separate decision into its own ADR in `adr/`, using [`templates/adr-template.md`](templates/adr-template.md).
 4. Add diagram sources to `diagrams/` as `.mmd` files, and embed the same Mermaid code in the case study's fenced code block so it renders on GitHub.
 5. Run every new file through the [sanitization checklist](docs/sanitization-guidelines.md#process-checklist-before-publishing-a-new-case-study-or-adr) before committing.
-6. Number new ADRs sequentially from the highest existing number in `adr/` — numbering is repo-wide, not per case study.
+6. Number new ADRs sequentially from the highest existing number in `adr/` — numbering is repo-wide, not per case study. In Claude Code, `/new-adr` walks through steps 3–7 for a single ADR.
 7. Update the root `README.md` tables (Case Studies and ADRs) to include the new entries.
 
 ## Writing Standard for ADRs
