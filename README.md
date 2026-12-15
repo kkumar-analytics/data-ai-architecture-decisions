@@ -36,8 +36,9 @@ data-ai-architecture-decisions/
 ├── diagrams/             Mermaid architecture diagram sources (.mmd) referenced by case studies
 ├── templates/            Reusable ADR template
 ├── docs/                 Process docs (sanitization rules, etc.)
+├── .claude/agents/       Claude Code subagent for a one-shot, on-request ADR review
 ├── .claude/skills/       Claude Code skill for drafting and validating a new ADR
-└── tests/                Validator tests and skill test scenarios, synthetic content only
+└── tests/                Validator tests, skill and subagent test scenarios
 ```
 
 The Mermaid architecture diagrams cover system context, runtime topology, trust boundaries, deterministic detection, and knowledge lifecycle.
