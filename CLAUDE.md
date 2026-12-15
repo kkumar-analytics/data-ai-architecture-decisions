@@ -19,6 +19,17 @@ The only code is the `/new-adr` skill's ADR validator:
 - `templates/adr-template.md` — the ADR structure (Context, Constraints, Decision, Alternatives Considered, Trade-offs, Operational Consequences). Existing ADRs also carry a `Documentation maturity` line (Flagship / Initial).
 - `README.md` — has the Case Studies and ADR tables, plus the repo-structure listing. Update them whenever you add or rename an entry.
 
+## ADR Review Policy
+
+These rules bind the main agent.
+
+- Invoke the `adr-reviewer` subagent only when the user explicitly asks. One request means one run.
+- Pass it the ADR path and any focus the user gave, not your own opinion of the ADR.
+- Present its findings faithfully, then stop. Do not fix, retry, re-invoke or resume it.
+- If its output is partial or unusable, say so and stop.
+- A second review, or any remediation, needs a new explicit request from the user.
+- The verdict is advice. It does not approve or block anything.
+
 ## Rules to follow when editing
 
 - **Sanitization is mandatory.** Read `docs/sanitization-guidelines.md` before adding or changing content. Never name the employer, clients, internal services, URLs, index/table names, ticket keys, project IDs, or exact production thresholds. Use role-based names (e.g. `Scheduled_Detection_Job`). Public technology and vendor names (Cloud Run, Firestore, MCP, etc.) stay specific. Run the checklist in that doc before finishing.
